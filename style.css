@@ -1,0 +1,310 @@
+body {
+    background-color: #fff0f5;
+    color: #4a3040;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #d63384;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+header h1 {
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: #ffe4ef;
+}
+nav {
+    background-color: #ffe4ef;
+    text-align: center;
+    padding: 18px;
+}
+nav a {
+    text-decoration: none;
+    color: #b03060;
+    font-weight: bold;
+    margin: 0 12px;
+    font-size: 15px;
+}
+nav a:hover {
+    color: #ffffff;
+    background-color: #d63384;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+#home {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #fff5f8;
+}
+#home h2 {
+    color: #d63384;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+#home p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #705568;
+}#about {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.profile-picture {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #d63384;
+    margin: 20px auto;
+    display: block;
+}
+
+#profile {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 50px 20px;
+    margin: 20px 0;
+}
+
+#profile h2 {
+    color: #d63384;
+    font-size: 28px;
+}
+
+#profile h3 {
+    color: #4a3040;
+    font-size: 22px;
+}
+
+.profile-details {
+    max-width: 400px;
+    margin: 20px auto;
+    text-align: left;
+    line-height: 2;
+    color: #4a3040;
+}
+/* PRODUCTS SECTION */
+
+#products {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #fff0f5;
+}
+
+#products h2 {
+    color: #d63384;
+    font-size: 28px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-card h3 {
+    color: #d63384;
+}
+
+.product-card p {
+    color: #705568;
+    line-height: 1.6;
+}
+/* SERVICES SECTION */
+
+#services {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #ffffff;
+}
+
+#services h2 {
+    color: #d63384;
+    font-size: 28px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.service-card {
+    background-color: #fff0f5;
+    padding: 25px;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.service-card h3 {
+    color: #d63384;
+}
+
+.service-card p {
+    color: #705568;
+    line-height: 1.6;
+}
+/* CONTACT SECTION */
+
+#contact {
+    background-color: #fff0f5;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#contact h2 {
+    color: #d63384;
+    font-size: 28px;
+}
+
+#contactForm {
+    max-width: 450px;
+    margin: 30px auto;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #d63384;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+#contactForm textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+#contactForm button {
+    background-color: #d63384;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#contactForm button:hover {
+    background-color: #b03060;
+}
+/* FOOTER SECTION */
+
+footer {
+    background-color: #d63384;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 15px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .product-card,
+    .service-card {
+        width: 100%;
+        max-width: 280px;
+        box-sizing: border-box;
+    }
+
+    #home h2 {
+        font-size: 25px;
+    }
+
+    #contactForm {
+        width: 100%;
+    }
+
+}
+/* CARD HOVER EFFECTS */
+
+.product-card,
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover,
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(214, 51, 132, 0.25);
+}
+/* HOMEPAGE BUTTONS */
+
+.hero-button,
+#welcomeButton {
+    display: inline-block;
+    background-color: #d63384;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 15px 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-button:hover,
+#welcomeButton:hover {
+    background-color: #b03060;
+    transform: scale(1.05);
+}
+/* SMOOTH SCROLLING */
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 20px;
+}
